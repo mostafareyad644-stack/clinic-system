@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تسجيل الدخول | عيادة الدكتوره عواطف</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-hero">
+        <div class="brand" style="color:white">
+          <div class="brand-badge"><i class="fa-solid fa-hospital"></i></div>
+          <div>عيادة الدكتوره عواطف</div>
+        </div>
+        <h2 style="margin:1rem 0 .6rem">بوابة الوصول للنظام</h2>
+        <p>نظام متكامل لإدارة العيادة، الحجوزات، والموظفين بالتصميم المهني المطلوب.</p>
+        <ul>
+          <li>لوحة تحكم للإدارة</li>
+          <li>لوحة استقبال للمرضى والحجوزات</li>
+          <li>لوحة طبيب للتشخيص والمتابعة</li>
+        </ul>
+      </div>
+      <div style="padding:1.2rem">
+        <h3 style="color:var(--primary)">تسجيل الدخول</h3>
+        <p class="muted">اختر الدور ثم أدخل بيانات الدخول</p>
+        <div class="roles">
+          <div class="role-card active" data-role="admin"><strong>Admin</strong><div class="small muted">الإدارة</div></div>
+          <div class="role-card" data-role="receptionist"><strong>Receptionist</strong><div class="small muted">الاستقبال</div></div>
+          <div class="role-card" data-role="doctor"><strong>Doctor</strong><div class="small muted">الطبيب</div></div>
+        </div>
+        <form id="loginForm" class="form-grid" style="margin-top:1rem">
+          <div>
+            <label>اسم المستخدم</label>
+            <input name="username" placeholder="admin / reception / doctor" required />
+          </div>
+          <div>
+            <label>كلمة المرور</label>
+            <input name="password" type="password" placeholder="********" required />
+          </div>
+          <button class="btn btn-primary" type="submit">دخول</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
