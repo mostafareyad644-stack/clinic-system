@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة الاستقبال | عيادة الدكتوره عواطف</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-badge"><i class="fa-solid fa-hospital"></i></div>
+          <div>عيادة الدكتوره عواطف</div>
+        </div>
+      </div>
+      <div class="sidebar-nav">
+        <button class="active" data-section="overview"><span>نظرة عامة</span><i class="fa-solid fa-chart-simple"></i></button>
+        <button data-section="patients"><span>المرضى</span><i class="fa-solid fa-users"></i></button>
+        <button data-section="appointments"><span>الحجوزات</span><i class="fa-solid fa-calendar-check"></i></button>
+        <button data-section="payments"><span>المدفوعات</span><i class="fa-solid fa-credit-card"></i></button>
+      </div>
+      <div style="margin-top:1.4rem">
+        <button class="btn btn-outline" id="logoutBtn" style="width:100%">تسجيل الخروج</button>
+      </div>
+    </aside>
+    <main class="main-panel">
+      <div class="topbar">
+        <div>
+          <h2 id="welcomeUser">مرحبًا</h2>
+          <div class="muted" id="roleBadge">لوحة الاستقبال</div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-outline sidebar-toggle" data-role="sidebar-toggle"><i class="fa-solid fa-bars"></i></button>
+          <button class="btn btn-outline" data-role="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+        </div>
+      </div>
+      <div id="statsGrid" class="stat-grid"></div>
+      <div id="dashboardContent"></div>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

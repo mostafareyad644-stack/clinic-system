@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحجز | عيادة الدكتوره عواطف</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand"><div class="brand-badge"><i class="fa-solid fa-hospital"></i></div><div>عيادة الدكتوره عواطف</div></a>
+      <button class="mobile-toggle" data-role="mobile-toggle" aria-label="قائمة"> <i class="fa-solid fa-bars"></i> </button>
+      <nav class="nav-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">الخدمات</a>
+        <a href="contact.html">التواصل</a>
+        <a class="active" href="appointment.html">الحجز</a>
+        <a href="login.html">دخول النظام</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="auth-card" style="grid-template-columns:1fr; width:min(900px,100%); margin:0 auto;">
+        <div style="padding:1.2rem">
+          <span class="badge"><i class="fa-solid fa-calendar-check"></i> الحجز الإلكتروني</span>
+          <h2 style="margin-top:.8rem">احجز موعدك بسهولة</h2>
+          <p class="muted">اختر الخدمة، الطبيب، اليوم والوقت، وسنراجع طلبك في أسرع وقت ممكن.</p>
+          <form id="appointmentForm" class="form-grid" style="margin-top:1rem">
+            <div class="row">
+              <div><label>الاسم الكامل</label><input name="patientName" placeholder="الاسم الكامل" required /></div>
+              <div><label>رقم الهاتف</label><input name="phone" placeholder="رقم الهاتف" required /></div>
+            </div>
+            <div class="row">
+              <div><label>الخدمة</label><select id="serviceSelect" name="serviceSelect" required></select></div>
+            </div>
+            <div class="row">
+              <div><label>الطبيب</label><select id="doctorSelect" name="doctorSelect" required></select></div>
+              <div><label>التاريخ</label><input name="date" type="date" required /></div>
+            </div>
+            <div class="row">
+              <div class="full"><label>الوقت</label><input name="time" type="time" required /></div>
+            </div>
+            <div class="row">
+              <div class="full"><label>ملاحظات إضافية</label><textarea name="notes" rows="4" placeholder="ملاحظات إضافية"></textarea></div>
+            </div>
+            <button class="btn btn-primary" type="submit">تأكيد الحجز</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div>© 2026 عيادة الدكتوره عواطف — جميع الحقوق محفوظة</div>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

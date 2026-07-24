@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عيادة الدكتوره عواطف</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <div class="brand-badge"><i class="fa-solid fa-hospital"></i></div>
+        <div>عيادة الدكتوره عواطف</div>
+      </a>
+      <button class="mobile-toggle" data-role="mobile-toggle" aria-label="قائمة"> <i class="fa-solid fa-bars"></i> </button>
+      <nav class="nav-links">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">الخدمات</a>
+        <a href="contact.html">التواصل</a>
+        <a href="appointment.html">الحجز</a>
+        <a href="login.html">دخول النظام</a>
+        <button class="btn btn-outline btn-sm" data-role="theme-toggle" title="تبديل الثيم"> <i class="fa-solid fa-sun"></i> </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><i class="fa-solid fa-shield-heart"></i> رعاية طبية مميزة</span>
+        <h1>مركز طبي احترافي يدمج الخبرة الطبية مع الراحة والسرعة.</h1>
+        <p>نقدم خدمات نسائية وتوليد، متابعة حمل، فحوصات تشخيصية، وعيادات متكاملة مع نظام حجز إلكتروني حديث ومميز.</p>
+        <div style="display:flex; gap:.7rem; flex-wrap:wrap; margin-top:1.2rem">
+          <a href="appointment.html" class="btn btn-primary">احجز الآن</a>
+          <a href="login.html" class="btn btn-outline">دخول النظام</a>
+        </div>
+      </div>
+      <div class="hero-card hero-media">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80" alt="Clinic" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <span class="badge"><i class="fa-solid fa-star"></i> لماذا تختارنا</span>
+        <h2>مؤسسة طبية تشبه أفضل المراكز الخاصة في السوق</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-box"><i class="fa-solid fa-user-shield"></i></div>
+          <h3>رعاية شخصية</h3>
+          <p class="muted">تقييم شامل، متابعة دقيقة، ومجموعة من الخدمات الطبية بأعلى مستوى من الجودة.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box"><i class="fa-solid fa-syringe"></i></div>
+          <h3>تكنولوجيا حديثة</h3>
+          <p class="muted">نستخدم أحدث الأجهزة والتقنيات في التشخيص والفحص الروتيني ومتابعة الحالات.</p>
+        </div>
+        <div class="card">
+          <div class="icon-box"><i class="fa-solid fa-clock"></i></div>
+          <h3>حجز سريع</h3>
+          <p class="muted">إمكانية الحجز الإلكتروني في دقائق مع اختيار اليوم والوقت والخدمة المناسبة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-title">
+        <span class="badge"><i class="fa-solid fa-stethoscope"></i> خدماتنا</span>
+        <h2>خدمات طبية متكاملة</h2>
+      </div>
+      <div id="servicesGrid" class="grid-3"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <span class="badge"><i class="fa-solid fa-list-check"></i> الأسعار</span>
+        <h2>خطط خدمات واضحة وشفافة</h2>
+      </div>
+      <div id="pricingGrid" class="grid-3"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <div class="card" id="doctorInfo"></div>
+      <div class="card">
+        <h3>احجز موعدًا الآن</h3>
+        <p class="muted">اختر خدمة، الطبيب، والتاريخ ثم أرسل طلبك وسنراجع الحجز قريبًا.</p>
+        <a href="appointment.html" class="btn btn-primary">الانتقال للحجز</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div>© 2026 عيادة الدكتوره عواطف — جميع الحقوق محفوظة</div>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
